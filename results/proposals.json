@@ -1,0 +1,28 @@
+{
+  "ordinary": {
+    "tasks": 6144,
+    "rule_sql": 4714,
+    "rule_route": 6144,
+    "rule_strict": 4714,
+    "expert_sql": 6008,
+    "expert_route": 6144,
+    "expert_strict": 6008,
+    "verified_sql": 6144,
+    "verified_route": 6144,
+    "verified_strict": 6144,
+    "reselected": 136
+  },
+  "distractor": {
+    "tasks": 2048,
+    "rule_sql": 252,
+    "rule_route": 0,
+    "rule_strict": 0,
+    "expert_sql": 2004,
+    "expert_route": 2048,
+    "expert_strict": 2004,
+    "verified_sql": 2048,
+    "verified_route": 2048,
+    "verified_strict": 2048,
+    "reselected": 44
+  }
+}

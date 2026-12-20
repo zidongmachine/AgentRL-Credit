@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="516" viewBox="0 0 1160 516" role="img" aria-labelledby="title desc">
+<title id="title">Strict success by trajectory length and feedback</title><desc id="desc">Three target-length buckets for each of two aligned evaluations.</desc>
+<style>text{font-family:"Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}</style>
+<rect width="100%" height="100%" rx="16" fill="#F8FAFC"/>
+<text x="35.00" y="45.00" font-weight="700" font-size="28px" fill="#123349" text-anchor="start">Where do tool workflows break down?</text>
+<text x="35.00" y="77.00" font-weight="400" font-size="16px" fill="#4B6978" text-anchor="start">Target length includes both SQL decisions. Every value is a five-seed mean.</text>
+<text x="224.00" y="119.00" font-weight="650" font-size="18px" fill="#123349" text-anchor="start">Held-out wording</text>
+<text x="292.00" y="151.00" font-weight="400" font-size="15px" fill="#4B6978" text-anchor="middle">3–5 steps</text>
+<text x="35.00" y="193.00" font-weight="600" font-size="17px" fill="#123349" text-anchor="start">SFT</text>
+<rect x="224.00" y="166.00" width="135.00" height="43.00" rx="3" fill="#08635F"/>
+<text x="291.00" y="194.00" font-weight="600" font-size="17px" fill="#FFFFFF" text-anchor="middle">96.62%</text>
+<text x="35.00" y="242.00" font-weight="600" font-size="17px" fill="#123349" text-anchor="start">Terminal GRPO</text>
+<rect x="224.00" y="215.00" width="135.00" height="43.00" rx="3" fill="#07635F"/>
+<text x="291.00" y="243.00" font-weight="600" font-size="17px" fill="#FFFFFF" text-anchor="middle">96.96%</text>
+<text x="35.00" y="291.00" font-weight="600" font-size="17px" fill="#123349" text-anchor="start">Process reward</text>
+<rect x="224.00" y="264.00" width="135.00" height="43.00" rx="3" fill="#06625E"/>
+<text x="291.00" y="292.00" font-weight="600" font-size="17px" fill="#FFFFFF" text-anchor="middle">97.62%</text>
+<text x="35.00" y="340.00" font-weight="600" font-size="17px" fill="#123349" text-anchor="start">Shared prefix</text>
+<rect x="224.00" y="313.00" width="135.00" height="43.00" rx="3" fill="#096460"/>
+<text x="291.00" y="341.00" font-weight="600" font-size="17px" fill="#FFFFFF" text-anchor="middle">96.04%</text>
+<text x="35.00" y="389.00" font-weight="600" font-size="17px" fill="#123349" text-anchor="start">Paired branch</text>
+<rect x="224.00" y="362.00" width="135.00" height="43.00" rx="3" fill="#08635F"/>
+<text x="291.00" y="390.00" font-weight="600" font-size="17px" fill="#FFFFFF" text-anchor="middle">96.62%</text>
+<text x="35.00" y="438.00" font-weight="600" font-size="17px" fill="#123349" text-anchor="start">Dynamic redraw</text>
+<rect x="224.00" y="411.00" width="135.00" height="43.00" rx="3" fill="#086360"/>
+<text x="291.00" y="439.00" font-weight="600" font-size="17px" fill="#FFFFFF" text-anchor="middle">96.42%</text>
+<text x="433.00" y="151.00" font-weight="400" font-size="15px" fill="#4B6978" text-anchor="middle">6–9 steps</text>
+<rect x="365.00" y="166.00" width="135.00" height="43.00" rx="3" fill="#0C6662"/>
+<text x="432.00" y="194.00" font-weight="600" font-size="17px" fill="#FFFFFF" text-anchor="middle">94.74%</text>
+<rect x="365.00" y="215.00" width="135.00" height="43.00" rx="3" fill="#0C6662"/>
+<text x="432.00" y="243.00" font-weight="600" font-size="17px" fill="#FFFFFF" text-anchor="middle">94.90%</text>
+<rect x="365.00" y="264.00" width="135.00" height="43.00" rx="3" fill="#086360"/>
+<text x="432.00" y="292.00" font-weight="600" font-size="17px" fill="#FFFFFF" text-anchor="middle">96.41%</text>
+<rect x="365.00" y="313.00" width="135.00" height="43.00" rx="3" fill="#106865"/>
+<text x="432.00" y="341.00" font-weight="600" font-size="17px" fill="#FFFFFF" text-anchor="middle">92.92%</text>
+<rect x="365.00" y="362.00" width="135.00" height="43.00" rx="3" fill="#0E6763"/>
+<text x="432.00" y="390.00" font-weight="600" font-size="17px" fill="#FFFFFF" text-anchor="middle">93.96%</text>
+<rect x="365.00" y="411.00" width="135.00" height="43.00" rx="3" fill="#0D6662"/>
+<text x="432.00" y="439.00" font-weight="600" font-size="17px" fill="#FFFFFF" text-anchor="middle">94.58%</text>
+<text x="574.00" y="151.00" font-weight="400" font-size="15px" fill="#4B6978" text-anchor="middle">10–16 steps</text>
+<rect x="506.00" y="166.00" width="135.00" height="43.00" rx="3" fill="#1A6F6C"/>
+<text x="573.00" y="194.00" font-weight="600" font-size="17px" fill="#FFFFFF" text-anchor="middle">88.60%</text>
+<rect x="506.00" y="215.00" width="135.00" height="43.00" rx="3" fill="#1A6F6C"/>
+<text x="573.00" y="243.00" font-weight="600" font-size="17px" fill="#FFFFFF" text-anchor="middle">88.66%</text>
+<rect x="506.00" y="264.00" width="135.00" height="43.00" rx="3" fill="#146B68"/>
+<text x="573.00" y="292.00" font-weight="600" font-size="17px" fill="#FFFFFF" text-anchor="middle">91.28%</text>
+<rect x="506.00" y="313.00" width="135.00" height="43.00" rx="3" fill="#237471"/>
+<text x="573.00" y="341.00" font-weight="600" font-size="17px" fill="#FFFFFF" text-anchor="middle">85.06%</text>
+<rect x="506.00" y="362.00" width="135.00" height="43.00" rx="3" fill="#1F726F"/>
+<text x="573.00" y="390.00" font-weight="600" font-size="17px" fill="#FFFFFF" text-anchor="middle">86.55%</text>
+<rect x="506.00" y="411.00" width="135.00" height="43.00" rx="3" fill="#1A6F6C"/>
+<text x="573.00" y="439.00" font-weight="600" font-size="17px" fill="#FFFFFF" text-anchor="middle">88.66%</text>
+<text x="683.00" y="119.00" font-weight="650" font-size="18px" fill="#123349" text-anchor="start">Paired distractors</text>
+<text x="751.00" y="151.00" font-weight="400" font-size="15px" fill="#4B6978" text-anchor="middle">3–5 steps</text>
+<rect x="683.00" y="166.00" width="135.00" height="43.00" rx="3" fill="#2E7C79"/>
+<text x="750.00" y="194.00" font-weight="600" font-size="17px" fill="#FFFFFF" text-anchor="middle">79.96%</text>
+<rect x="683.00" y="215.00" width="135.00" height="43.00" rx="3" fill="#2E7C79"/>
+<text x="750.00" y="243.00" font-weight="600" font-size="17px" fill="#FFFFFF" text-anchor="middle">80.00%</text>
+<rect x="683.00" y="264.00" width="135.00" height="43.00" rx="3" fill="#2F7C79"/>
+<text x="750.00" y="292.00" font-weight="600" font-size="17px" fill="#FFFFFF" text-anchor="middle">79.83%</text>
+<rect x="683.00" y="313.00" width="135.00" height="43.00" rx="3" fill="#307D7A"/>
+<text x="750.00" y="341.00" font-weight="600" font-size="17px" fill="#FFFFFF" text-anchor="middle">79.33%</text>
+<rect x="683.00" y="362.00" width="135.00" height="43.00" rx="3" fill="#2D7B78"/>
+<text x="750.00" y="390.00" font-weight="600" font-size="17px" fill="#FFFFFF" text-anchor="middle">80.50%</text>
+<rect x="683.00" y="411.00" width="135.00" height="43.00" rx="3" fill="#307D7B"/>
+<text x="750.00" y="439.00" font-weight="600" font-size="17px" fill="#FFFFFF" text-anchor="middle">79.12%</text>
+<text x="892.00" y="151.00" font-weight="400" font-size="15px" fill="#4B6978" text-anchor="middle">6–9 steps</text>
+<rect x="824.00" y="166.00" width="135.00" height="43.00" rx="3" fill="#3F8684"/>
+<text x="891.00" y="194.00" font-weight="600" font-size="17px" fill="#FFFFFF" text-anchor="middle">72.76%</text>
+<rect x="824.00" y="215.00" width="135.00" height="43.00" rx="3" fill="#3B8482"/>
+<text x="891.00" y="243.00" font-weight="600" font-size="17px" fill="#FFFFFF" text-anchor="middle">74.48%</text>
+<rect x="824.00" y="264.00" width="135.00" height="43.00" rx="3" fill="#3B8482"/>
+<text x="891.00" y="292.00" font-weight="600" font-size="17px" fill="#FFFFFF" text-anchor="middle">74.38%</text>
+<rect x="824.00" y="313.00" width="135.00" height="43.00" rx="3" fill="#3C8482"/>
+<text x="891.00" y="341.00" font-weight="600" font-size="17px" fill="#FFFFFF" text-anchor="middle">74.11%</text>
+<rect x="824.00" y="362.00" width="135.00" height="43.00" rx="3" fill="#398280"/>
+<text x="891.00" y="390.00" font-weight="600" font-size="17px" fill="#FFFFFF" text-anchor="middle">75.52%</text>
+<rect x="824.00" y="411.00" width="135.00" height="43.00" rx="3" fill="#408785"/>
+<text x="891.00" y="439.00" font-weight="600" font-size="17px" fill="#FFFFFF" text-anchor="middle">72.34%</text>
+<text x="1033.00" y="151.00" font-weight="400" font-size="15px" fill="#4B6978" text-anchor="middle">10–16 steps</text>
+<rect x="965.00" y="166.00" width="135.00" height="43.00" rx="3" fill="#5F9A9A"/>
+<text x="1032.00" y="194.00" font-weight="600" font-size="17px" fill="#FFFFFF" text-anchor="middle">59.17%</text>
+<rect x="965.00" y="215.00" width="135.00" height="43.00" rx="3" fill="#569594"/>
+<text x="1032.00" y="243.00" font-weight="600" font-size="17px" fill="#FFFFFF" text-anchor="middle">62.77%</text>
+<rect x="965.00" y="264.00" width="135.00" height="43.00" rx="3" fill="#579594"/>
+<text x="1032.00" y="292.00" font-weight="600" font-size="17px" fill="#FFFFFF" text-anchor="middle">62.62%</text>
+<rect x="965.00" y="313.00" width="135.00" height="43.00" rx="3" fill="#579594"/>
+<text x="1032.00" y="341.00" font-weight="600" font-size="17px" fill="#FFFFFF" text-anchor="middle">62.71%</text>
+<rect x="965.00" y="362.00" width="135.00" height="43.00" rx="3" fill="#559493"/>
+<text x="1032.00" y="390.00" font-weight="600" font-size="17px" fill="#FFFFFF" text-anchor="middle">63.51%</text>
+<rect x="965.00" y="411.00" width="135.00" height="43.00" rx="3" fill="#5E9A99"/>
+<text x="1032.00" y="439.00" font-weight="600" font-size="17px" fill="#FFFFFF" text-anchor="middle">59.55%</text>
+<text x="35.00" y="489.00" font-weight="400" font-size="16px" fill="#4B6978" text-anchor="start">Strict success · 480 short, 384 medium and 672 long tasks per seed</text>
+</svg>

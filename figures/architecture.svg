@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="526" viewBox="0 0 1160 526" role="img" aria-labelledby="title desc">
+<title id="title">An executable SQL policy with paired credit assignment</title>
+<desc id="desc">The policy selects an aggregate, a zone and tool actions. SQL is checked against a Python reference on three databases. Two sampled continuations share a prefix before their first independent decision.</desc>
+<defs>
+ <marker id="arrow" markerWidth="7" markerHeight="7" refX="5.5" refY="3.5" orient="auto"><path fill="#627789" d="M0 0L7 3.5L0 7Z"/></marker>
+ <style>
+ text{font-family:"Segoe UI",Arial,sans-serif;fill:#122F43}
+ .title{font-weight:700;font-size:29px}
+ .label{font-weight:700;font-size:13px;letter-spacing:1.7px;fill:#007C73}
+ .head{font-weight:650;font-size:21px}
+ .copy{font-size:17px;fill:#425F71}
+ .small{font-size:15px;fill:#425F71}
+ .code{font-family:Consolas,monospace;font-size:16px}
+ .arrow{stroke:#627789;stroke-width:2;fill:none;marker-end:url(#arrow)}
+ </style>
+</defs>
+<rect width="1160" height="526" rx="16" fill="#F6F9FB"/>
+<text x="35" y="45" class="title">From a request to an executable decision</text>
+<text x="1123" y="43" class="label" text-anchor="end">AGENTRL-CREDIT</text>
+<g fill="white" stroke="#D0DFE6">
+ <rect x="35" y="75" width="232" height="170" rx="12"/>
+ <rect x="305" y="75" width="239" height="170" rx="12"/>
+ <rect x="582" y="75" width="234" height="170" rx="12"/>
+ <rect x="854" y="75" width="271" height="170" rx="12"/>
+</g>
+<path class="arrow" d="M268 158H295"/><path class="arrow" d="M545 158H572"/><path class="arrow" d="M817 158H844"/>
+<text x="53" y="103" class="label">01  /  REQUEST</text>
+<text x="53" y="138" class="head">Distinct orders</text>
+<text x="53" y="167" class="copy">Filter stores in zone 1.</text>
+<text x="53" y="210" class="small">One row per sales line</text>
+<text x="323" y="103" class="label">02  /  POLICY</text>
+<text x="323" y="138" class="head">Frozen Qwen3-4B</text>
+<text x="323" y="167" class="copy">Train a rank-4 update</text>
+<text x="323" y="210" class="code">hWᵀ + hAB</text>
+<text x="600" y="103" class="label">03  /  SQL ACTIONS</text>
+<text x="600" y="138" class="head">8 metrics × 4 zones</text>
+<text x="600" y="167" class="code">COUNT(DISTINCT oid)</text>
+<text x="600" y="210" class="code">WHERE zone = 1</text>
+<text x="872" y="103" class="label">04  /  EXECUTION</text>
+<text x="872" y="138" class="head">Three SQLite worlds</text>
+<text x="872" y="167" class="copy">Compare each answer</text>
+<text x="872" y="192" class="copy">with Python arithmetic</text>
+<path d="M35 272H1125" stroke="#CDDBE4"/>
+<text x="35" y="306" class="label">ONE SHARED PREFIX  /  TWO SAMPLED CONTINUATIONS</text>
+<text x="35" y="345" class="head">Current service state</text>
+<text x="35" y="375" class="copy">The request timed out.</text>
+<text x="35" y="399" class="copy">One retry remains.</text>
+<rect x="327" y="357" width="182" height="57" rx="8" fill="#E6EFF7"/>
+<text class="head" x="418" y="393" text-anchor="middle">SQL  ·  A, A</text>
+<path class="arrow" d="M509 385H546Q561 385 561 370V354Q561 339 576 339H606"/>
+<path class="arrow" d="M509 385H546Q561 385 561 400V416Q561 431 576 431H606"/>
+<rect x="616" y="314" width="228" height="51" rx="8" fill="#D7F0EC"/>
+<rect x="616" y="406" width="228" height="51" rx="8" fill="#F9E8DA"/>
+<text x="730" y="346" class="head" text-anchor="middle" style="fill:#046C63">Retry request</text>
+<text x="730" y="438" class="head" text-anchor="middle" style="fill:#A14D1C">Submit early</text>
+<path class="arrow" d="M845 339H893"/><path class="arrow" d="M845 431H893"/>
+<text x="908" y="345" class="head">Continue</text>
+<text x="908" y="437" class="head">Stop at error</text>
+<text x="35" y="493" class="copy">Only a reached fork with different actions can receive the extra pairwise advantage.</text>
+</svg>

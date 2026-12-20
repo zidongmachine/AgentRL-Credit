@@ -1,0 +1,7 @@
+# Tested package versions. The demo and SQLite replay only require Python 3.11+.
+numpy==2.5.5
+torch==2.9.1
+# Local Hugging Face inference with offline_gpu.py
+transformers==5.27.1
+accelerate==1.16.0
+safetensors==0.8.0

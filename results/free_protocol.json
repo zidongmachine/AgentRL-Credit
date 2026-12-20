@@ -1,0 +1,32 @@
+{
+  "model": "Qwen3-4B-Instruct-2507",
+  "torch": "2.9.1+cu128",
+  "transformers": "5.27.1",
+  "python": "3.12.4",
+  "device": "NVIDIA GeForce RTX 4080 Laptop GPU",
+  "precision": "bf16",
+  "letters": "ABCDEFGH",
+  "token_ids": [
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39
+  ],
+  "config_sha256": "5beea1a4a34c62782bfb2f911c606741a3bab8f92d80a118fa053c28af12e8ba",
+  "mode": "generate",
+  "system": "你是 SQLite 分析师。只输出一条返回单个数值的 SELECT 语句，不要解释，不要代码围栏。",
+  "max_new": 110,
+  "prompt_sha256": "61171df8aa36d1baa94fe67bdbf45234a06edb405591c65868fe33d925a3b2c0",
+  "n": 1536,
+  "unique": 1536,
+  "tokens": 189254,
+  "peak_mib": 8133,
+  "seconds": 380.64,
+  "outputs": {
+    "answers.json": "cb4bee644a7a9e5bad9bea3735a0c58de4fde00504ddccfc135e5e8b46a9b396"
+  }
+}

@@ -1,0 +1,598 @@
+{
+  "totals": {
+    "groups": 460800,
+    "retained": 3686400,
+    "extras": 95608,
+    "active": 30342501,
+    "extra_active": 817412,
+    "updates": 57600,
+    "sampled": 3782008,
+    "executed_actions": 31159913
+  },
+  "runs": {
+    "fixed": 25,
+    "quality": 20,
+    "dose_0": 15,
+    "dose_64": 15,
+    "dose_256": 15,
+    "dose_1024": 15,
+    "dose_3072": 15,
+    "dose_6144": 15,
+    "dose_8192": 15
+  },
+  "selected": {
+    "101": {
+      "selected": "recovery",
+      "dev": {
+        "normal": {
+          "n": 512,
+          "correct": 384,
+          "sql": 457,
+          "single": 505,
+          "route": 430
+        },
+        "balanced": {
+          "n": 512,
+          "correct": 414,
+          "sql": 414,
+          "single": 486,
+          "route": 512
+        },
+        "recovery": {
+          "n": 512,
+          "correct": 467,
+          "sql": 467,
+          "single": 483,
+          "route": 512
+        },
+        "grpo": {
+          "n": 512,
+          "correct": 406,
+          "sql": 482,
+          "single": 506,
+          "route": 430
+        },
+        "process": {
+          "n": 512,
+          "correct": 407,
+          "sql": 485,
+          "single": 509,
+          "route": 430
+        },
+        "shared": {
+          "n": 512,
+          "correct": 404,
+          "sql": 481,
+          "single": 509,
+          "route": 430
+        },
+        "branch": {
+          "n": 512,
+          "correct": 408,
+          "sql": 484,
+          "single": 509,
+          "route": 430
+        },
+        "dynamic": {
+          "n": 512,
+          "correct": 455,
+          "sql": 455,
+          "single": 490,
+          "route": 512
+        }
+      }
+    },
+    "202": {
+      "selected": "balanced",
+      "dev": {
+        "normal": {
+          "n": 512,
+          "correct": 399,
+          "sql": 474,
+          "single": 510,
+          "route": 430
+        },
+        "balanced": {
+          "n": 512,
+          "correct": 480,
+          "sql": 480,
+          "single": 504,
+          "route": 512
+        },
+        "recovery": {
+          "n": 512,
+          "correct": 401,
+          "sql": 476,
+          "single": 510,
+          "route": 430
+        },
+        "grpo": {
+          "n": 512,
+          "correct": 400,
+          "sql": 477,
+          "single": 501,
+          "route": 430
+        },
+        "process": {
+          "n": 512,
+          "correct": 402,
+          "sql": 479,
+          "single": 502,
+          "route": 430
+        },
+        "shared": {
+          "n": 512,
+          "correct": 407,
+          "sql": 484,
+          "single": 507,
+          "route": 430
+        },
+        "branch": {
+          "n": 512,
+          "correct": 407,
+          "sql": 485,
+          "single": 509,
+          "route": 430
+        },
+        "dynamic": {
+          "n": 512,
+          "correct": 403,
+          "sql": 480,
+          "single": 504,
+          "route": 430
+        }
+      }
+    },
+    "303": {
+      "selected": "balanced",
+      "dev": {
+        "normal": {
+          "n": 512,
+          "correct": 451,
+          "sql": 451,
+          "single": 475,
+          "route": 512
+        },
+        "balanced": {
+          "n": 512,
+          "correct": 481,
+          "sql": 481,
+          "single": 509,
+          "route": 512
+        },
+        "recovery": {
+          "n": 512,
+          "correct": 396,
+          "sql": 470,
+          "single": 510,
+          "route": 430
+        },
+        "grpo": {
+          "n": 512,
+          "correct": 472,
+          "sql": 472,
+          "single": 504,
+          "route": 512
+        },
+        "process": {
+          "n": 512,
+          "correct": 482,
+          "sql": 482,
+          "single": 509,
+          "route": 512
+        },
+        "shared": {
+          "n": 512,
+          "correct": 485,
+          "sql": 485,
+          "single": 502,
+          "route": 512
+        },
+        "branch": {
+          "n": 512,
+          "correct": 489,
+          "sql": 489,
+          "single": 508,
+          "route": 512
+        },
+        "dynamic": {
+          "n": 512,
+          "correct": 455,
+          "sql": 455,
+          "single": 489,
+          "route": 512
+        }
+      }
+    },
+    "404": {
+      "selected": "normal",
+      "dev": {
+        "normal": {
+          "n": 512,
+          "correct": 491,
+          "sql": 491,
+          "single": 508,
+          "route": 512
+        },
+        "balanced": {
+          "n": 512,
+          "correct": 395,
+          "sql": 469,
+          "single": 510,
+          "route": 430
+        },
+        "recovery": {
+          "n": 512,
+          "correct": 400,
+          "sql": 476,
+          "single": 500,
+          "route": 430
+        },
+        "grpo": {
+          "n": 512,
+          "correct": 406,
+          "sql": 483,
+          "single": 504,
+          "route": 430
+        },
+        "process": {
+          "n": 512,
+          "correct": 406,
+          "sql": 483,
+          "single": 505,
+          "route": 430
+        },
+        "shared": {
+          "n": 512,
+          "correct": 407,
+          "sql": 484,
+          "single": 508,
+          "route": 430
+        },
+        "branch": {
+          "n": 512,
+          "correct": 404,
+          "sql": 481,
+          "single": 508,
+          "route": 430
+        },
+        "dynamic": {
+          "n": 512,
+          "correct": 402,
+          "sql": 479,
+          "single": 504,
+          "route": 430
+        }
+      }
+    },
+    "505": {
+      "selected": "normal",
+      "dev": {
+        "normal": {
+          "n": 512,
+          "correct": 400,
+          "sql": 476,
+          "single": 510,
+          "route": 430
+        },
+        "balanced": {
+          "n": 512,
+          "correct": 396,
+          "sql": 471,
+          "single": 507,
+          "route": 430
+        },
+        "recovery": {
+          "n": 512,
+          "correct": 363,
+          "sql": 435,
+          "single": 510,
+          "route": 430
+        },
+        "grpo": {
+          "n": 512,
+          "correct": 405,
+          "sql": 481,
+          "single": 504,
+          "route": 430
+        },
+        "process": {
+          "n": 512,
+          "correct": 400,
+          "sql": 477,
+          "single": 500,
+          "route": 430
+        },
+        "shared": {
+          "n": 512,
+          "correct": 468,
+          "sql": 468,
+          "single": 490,
+          "route": 512
+        },
+        "branch": {
+          "n": 512,
+          "correct": 468,
+          "sql": 468,
+          "single": 490,
+          "route": 512
+        },
+        "dynamic": {
+          "n": 512,
+          "correct": 463,
+          "sql": 463,
+          "single": 490,
+          "route": 512
+        }
+      }
+    }
+  },
+  "data": {
+    "pre": {
+      "tasks": 8192,
+      "hard": 2048,
+      "lengths": {
+        "16": 512,
+        "4": 1024,
+        "5": 1024,
+        "13": 512,
+        "7": 512,
+        "9": 512,
+        "8": 512,
+        "6": 512,
+        "12": 512,
+        "10": 512,
+        "11": 512,
+        "15": 512,
+        "14": 512,
+        "3": 512
+      },
+      "buckets": {
+        "long": 3584,
+        "short": 2560,
+        "medium": 2048
+      }
+    },
+    "online": {
+      "tasks": 3072,
+      "hard": 1024,
+      "lengths": {
+        "12": 192,
+        "15": 192,
+        "13": 192,
+        "4": 384,
+        "5": 384,
+        "6": 192,
+        "16": 192,
+        "10": 192,
+        "3": 192,
+        "11": 192,
+        "14": 192,
+        "8": 192,
+        "9": 192,
+        "7": 192
+      },
+      "buckets": {
+        "long": 1344,
+        "short": 960,
+        "medium": 768
+      }
+    },
+    "dev": {
+      "tasks": 512,
+      "hard": 0,
+      "lengths": {
+        "10": 32,
+        "14": 32,
+        "12": 32,
+        "6": 32,
+        "13": 32,
+        "8": 32,
+        "15": 32,
+        "11": 32,
+        "7": 32,
+        "9": 32,
+        "5": 64,
+        "4": 64,
+        "16": 32,
+        "3": 32
+      },
+      "buckets": {
+        "long": 224,
+        "medium": 128,
+        "short": 160
+      }
+    },
+    "test": {
+      "tasks": 1536,
+      "hard": 0,
+      "lengths": {
+        "13": 96,
+        "6": 96,
+        "4": 192,
+        "15": 96,
+        "16": 96,
+        "14": 96,
+        "8": 96,
+        "5": 192,
+        "10": 96,
+        "12": 96,
+        "7": 96,
+        "11": 96,
+        "9": 96,
+        "3": 96
+      },
+      "buckets": {
+        "long": 672,
+        "medium": 384,
+        "short": 480
+      }
+    },
+    "stress": {
+      "tasks": 1536,
+      "hard": 1536,
+      "lengths": {
+        "13": 96,
+        "6": 96,
+        "4": 192,
+        "15": 96,
+        "16": 96,
+        "14": 96,
+        "8": 96,
+        "5": 192,
+        "10": 96,
+        "12": 96,
+        "7": 96,
+        "11": 96,
+        "9": 96,
+        "3": 96
+      },
+      "buckets": {
+        "long": 672,
+        "medium": 384,
+        "short": 480
+      }
+    },
+    "prompt_count": 35334,
+    "prompt_sha256": "2702beaed9322aac38dab07301a1216698d5a6560806218626ec6d3a145a0b29"
+  },
+  "cache": {
+    "model": "Qwen3-4B-Instruct-2507",
+    "torch": "2.9.1+cu128",
+    "transformers": "5.27.1",
+    "python": "3.12.4",
+    "device": "NVIDIA GeForce RTX 4080 Laptop GPU",
+    "precision": "bf16",
+    "letters": "ABCDEFGH",
+    "token_ids": [
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39
+    ],
+    "config_sha256": "5beea1a4a34c62782bfb2f911c606741a3bab8f92d80a118fa053c28af12e8ba",
+    "mode": "states",
+    "system": "你是数据分析助手。每次仅输出所选动作对应的一个英文字母。",
+    "max_new": 128,
+    "prompt_sha256": "2702beaed9322aac38dab07301a1216698d5a6560806218626ec6d3a145a0b29",
+    "n": 35334,
+    "unique": 35334,
+    "tokens": 3779994,
+    "peak_mib": 8090,
+    "seconds": 822.641,
+    "outputs": {
+      "head.npy": "7f94d04ac20fa49c09eb1ef62f59440de2a70e4b7253b795ae8cda5c986d053e",
+      "states.npy": "82083fbfc092aab2a1c647ce09a9db8b58b0febe8490ab0fb33c9c34f8b8a068"
+    }
+  },
+  "sqlite": {
+    "pre": {
+      "tasks": 8192,
+      "sqlite_statements": 786432,
+      "single_matches": 74780,
+      "triple_matches": 8193,
+      "ambiguous": 1,
+      "source_sha256": "f5eca950e89874e4066a44d6118781195590b0727e92b95acc27d8061199e8f0",
+      "seconds": 20.1,
+      "table_sha256": "6da7730b70bbfd70b0fab78fd1f97d897e33552eb7f7c93fe4794404b40e8862"
+    },
+    "online": {
+      "tasks": 3072,
+      "sqlite_statements": 294912,
+      "single_matches": 28040,
+      "triple_matches": 3072,
+      "ambiguous": 0,
+      "source_sha256": "66ee29dd6c2630d66f573b0464f58182deebb26ae78d4fe6d91bcb93db361278",
+      "seconds": 6.31,
+      "table_sha256": "9604d99bf973cd3ef0493fb93fdf3187896af3eb851e8de9e379563744784ae7"
+    },
+    "dev": {
+      "tasks": 512,
+      "sqlite_statements": 49152,
+      "single_matches": 4674,
+      "triple_matches": 512,
+      "ambiguous": 0,
+      "source_sha256": "32d8c5e78389d6c9146d9e2d6ec9afcd463b56ef8268a5e7fd71b9b5e68f9cd8",
+      "seconds": 1.1,
+      "table_sha256": "33323c7d76434105f490b5da428d923b39b1365a9536b6e6d9addb25c7dd7b9d"
+    },
+    "test": {
+      "tasks": 1536,
+      "sqlite_statements": 147456,
+      "single_matches": 14018,
+      "triple_matches": 1536,
+      "ambiguous": 0,
+      "source_sha256": "0209c3745879edac95f8e4031c4bf14f1cbe8863e10c1422b95dc41977965545",
+      "seconds": 3.36,
+      "table_sha256": "6615252e080ff438f120433ec8997119f7b61b844c9db5e62b28d93b06dcf1fa"
+    }
+  },
+  "mix": {
+    "normal": [
+      288,
+      288,
+      288,
+      288,
+      288,
+      192,
+      192,
+      192,
+      192,
+      192,
+      192,
+      96,
+      96,
+      96,
+      96,
+      96
+    ],
+    "balanced": [
+      192,
+      192,
+      192,
+      192,
+      192,
+      192,
+      192,
+      192,
+      192,
+      192,
+      192,
+      192,
+      192,
+      192,
+      192,
+      192
+    ],
+    "recovery": [
+      96,
+      96,
+      96,
+      96,
+      96,
+      192,
+      192,
+      192,
+      192,
+      192,
+      192,
+      288,
+      288,
+      288,
+      288,
+      288
+    ]
+  },
+  "bits": {
+    "ok": 0,
+    "sql_ok": 1,
+    "single_ok": 2,
+    "route": 3
+  },
+  "originals": 16,
+  "trainable": 10272
+}

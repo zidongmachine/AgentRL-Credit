@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="491" viewBox="0 0 1160 491" role="img" aria-labelledby="title desc">
+<title id="title">What changes after dynamic resampling?</title><desc id="desc">The first and last draws come from the same policy batch. Accuracy compares separately trained policies.</desc>
+<style>text{font-family:"Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}</style>
+<rect width="100%" height="100%" rx="16" fill="#F8FAFC"/>
+<text x="35.00" y="44.00" font-weight="700" font-size="27px" fill="#123349" text-anchor="start">Does a more informative rollout batch improve the policy?</text>
+<text x="35.00" y="76.00" font-weight="400" font-size="16px" fill="#4B6978" text-anchor="start">Five training seeds · 15,360 online groups · one redraw allowed per group</text>
+<text x="38.00" y="122.00" font-weight="650" font-size="20px" fill="#123349" text-anchor="start">Within each training batch</text>
+<rect x="38.00" y="140.00" width="17.00" height="13.00" rx="3" fill="#4B6978"/>
+<text x="62.00" y="152.00" font-weight="400" font-size="15px" fill="#4B6978" text-anchor="start">First draw</text>
+<rect x="266.00" y="140.00" width="17.00" height="13.00" rx="3" fill="#007F74"/>
+<text x="290.00" y="152.00" font-weight="400" font-size="15px" fill="#4B6978" text-anchor="start">Retained draw</text>
+<text x="38.00" y="193.00" font-weight="600" font-size="16px" fill="#123349" text-anchor="start">Mixed terminal outcome</text>
+<text x="525.00" y="193.00" font-weight="650" font-size="16px" fill="#007F74" text-anchor="end">+37.77 pp</text>
+<rect x="38.00" y="206.00" width="91.00" height="21.00" rx="3" fill="#4B6978"/>
+<text x="137.00" y="222.00" font-weight="600" font-size="15px" fill="#123349" text-anchor="start">22.19%</text>
+<rect x="38.00" y="238.00" width="245.84" height="21.00" rx="3" fill="#007F74"/>
+<text x="291.84" y="254.00" font-weight="600" font-size="15px" fill="#123349" text-anchor="start">59.96%</text>
+<text x="38.00" y="314.00" font-weight="600" font-size="16px" fill="#123349" text-anchor="start">Variable total reward</text>
+<text x="525.00" y="314.00" font-weight="650" font-size="16px" fill="#007F74" text-anchor="end">+38.24 pp</text>
+<rect x="38.00" y="327.00" width="94.89" height="21.00" rx="3" fill="#4B6978"/>
+<text x="140.89" y="343.00" font-weight="600" font-size="15px" fill="#123349" text-anchor="start">23.14%</text>
+<rect x="38.00" y="359.00" width="251.66" height="21.00" rx="3" fill="#007F74"/>
+<text x="297.66" y="375.00" font-weight="600" font-size="15px" fill="#123349" text-anchor="start">61.38%</text>
+<text x="593.00" y="122.00" font-weight="650" font-size="20px" fill="#123349" text-anchor="start">Final strict success</text>
+<rect x="593.00" y="140.00" width="17.00" height="13.00" rx="3" fill="#4B6978"/>
+<text x="617.00" y="152.00" font-weight="400" font-size="15px" fill="#4B6978" text-anchor="start">Paired branch</text>
+<rect x="821.00" y="140.00" width="17.00" height="13.00" rx="3" fill="#007F74"/>
+<text x="845.00" y="152.00" font-weight="400" font-size="15px" fill="#4B6978" text-anchor="start">Dynamic redraw</text>
+<text x="593.00" y="193.00" font-weight="600" font-size="16px" fill="#123349" text-anchor="start">Held-out wording</text>
+<text x="1080.00" y="193.00" font-weight="650" font-size="16px" fill="#007F74" text-anchor="end">+1.02 pp</text>
+<rect x="593.00" y="206.00" width="375.35" height="21.00" rx="3" fill="#4B6978"/>
+<text x="976.35" y="222.00" font-weight="600" font-size="15px" fill="#123349" text-anchor="start">91.55%</text>
+<rect x="593.00" y="238.00" width="379.52" height="21.00" rx="3" fill="#007F74"/>
+<text x="980.52" y="254.00" font-weight="600" font-size="15px" fill="#123349" text-anchor="start">92.57%</text>
+<text x="593.00" y="314.00" font-weight="600" font-size="16px" fill="#123349" text-anchor="start">Paired distractors</text>
+<text x="1080.00" y="314.00" font-weight="650" font-size="16px" fill="#BE5B29" text-anchor="end">-2.96 pp</text>
+<rect x="593.00" y="327.00" width="294.47" height="21.00" rx="3" fill="#4B6978"/>
+<text x="895.47" y="343.00" font-weight="600" font-size="15px" fill="#123349" text-anchor="start">71.82%</text>
+<rect x="593.00" y="359.00" width="282.36" height="21.00" rx="3" fill="#007F74"/>
+<text x="883.36" y="375.00" font-weight="600" font-size="15px" fill="#123349" text-anchor="start">68.87%</text>
+<path d="M35.00 415.00L1125.00 415.00" stroke="#D7E3E9" stroke-width="1"/>
+<text x="35.00" y="456.00" font-weight="600" font-size="18px" fill="#123349" text-anchor="start">Additional sampling cost    +95,608 trajectories (77.81%)    ·    +779,812 executed actions</text>
+</svg>

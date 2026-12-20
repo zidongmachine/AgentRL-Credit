@@ -1,0 +1,68 @@
+{
+  "blocks": {
+    "pre": 16,
+    "online": 6,
+    "dev": 1,
+    "test": 3
+  },
+  "hard_blocks": {
+    "pre": [
+      3,
+      7,
+      11,
+      15
+    ],
+    "online": [
+      2,
+      5
+    ],
+    "dev": [],
+    "test": []
+  },
+  "data_seed": 170231,
+  "seeds": [
+    101,
+    202,
+    303,
+    404,
+    505
+  ],
+  "doses": [
+    0,
+    64,
+    256,
+    1024,
+    3072,
+    6144,
+    8192
+  ],
+  "sft": {
+    "batch": 64,
+    "epochs": 3,
+    "lr": 0.004,
+    "temperature": 2.5,
+    "fixed_rows": 3072
+  },
+  "policy": {
+    "rank": 4,
+    "weight_decay": 0.01,
+    "clip_norm": 2
+  },
+  "rl": {
+    "groups": 16,
+    "samples": 8,
+    "epochs": 2,
+    "lr": 0.00085,
+    "temperature": 5,
+    "resample_temperature": 8,
+    "clip": 0.2,
+    "progress": 0.35,
+    "sql": 0.15,
+    "penalty": 0.025,
+    "paired": 0.5
+  },
+  "bootstrap": {
+    "draws": 5000,
+    "seed": 511
+  }
+}

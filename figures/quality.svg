@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="490" viewBox="0 0 1160 490" role="img" aria-labelledby="title desc">
+<title id="title">Strict success across supervision sources</title><desc id="desc">Each policy receives the same number of demonstration trajectories and supervised actions.</desc>
+<style>text{font-family:"Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}</style>
+<rect width="100%" height="100%" rx="16" fill="#F8FAFC"/>
+<text x="35.00" y="44.00" font-weight="700" font-size="28px" fill="#123349" text-anchor="start">Which demonstrations transfer to distracting inputs?</text>
+<text x="35.00" y="76.00" font-weight="400" font-size="17px" fill="#4B6978" text-anchor="start">Each row uses 3,072 demonstrations and 81,792 supervised actions.</text>
+<text x="243.00" y="120.00" font-weight="650" font-size="19px" fill="#375BB0" text-anchor="start">Held-out wording</text>
+<path d="M243.00 157.00L243.00 427.00" stroke="#D7E3E9" stroke-width="1"/>
+<text x="243.00" y="148.00" font-weight="400" font-size="13px" fill="#4B6978" text-anchor="middle">0%</text>
+<path d="M328.00 157.00L328.00 427.00" stroke="#D7E3E9" stroke-width="1"/>
+<text x="328.00" y="148.00" font-weight="400" font-size="13px" fill="#4B6978" text-anchor="middle">25%</text>
+<path d="M413.00 157.00L413.00 427.00" stroke="#D7E3E9" stroke-width="1"/>
+<text x="413.00" y="148.00" font-weight="400" font-size="13px" fill="#4B6978" text-anchor="middle">50%</text>
+<path d="M498.00 157.00L498.00 427.00" stroke="#D7E3E9" stroke-width="1"/>
+<text x="498.00" y="148.00" font-weight="400" font-size="13px" fill="#4B6978" text-anchor="middle">75%</text>
+<path d="M583.00 157.00L583.00 427.00" stroke="#D7E3E9" stroke-width="1"/>
+<text x="583.00" y="148.00" font-weight="400" font-size="13px" fill="#4B6978" text-anchor="middle">100%</text>
+<text x="35.00" y="196.00" font-weight="600" font-size="17px" fill="#123349" text-anchor="start">Keyword rules</text>
+<rect x="243.00" y="178.00" width="236.23" height="25.00" rx="3" fill="#375BB0"/>
+<text x="488.23" y="196.00" font-weight="600" font-size="15px" fill="#375BB0" text-anchor="start">69.48%</text>
+<text x="35.00" y="266.00" font-weight="600" font-size="17px" fill="#123349" text-anchor="start">Expert proposals</text>
+<rect x="243.00" y="248.00" width="255.66" height="25.00" rx="3" fill="#375BB0"/>
+<text x="507.66" y="266.00" font-weight="600" font-size="15px" fill="#375BB0" text-anchor="start">75.20%</text>
+<text x="35.00" y="336.00" font-weight="600" font-size="17px" fill="#123349" text-anchor="start">Three-DB verification</text>
+<rect x="243.00" y="318.00" width="256.20" height="25.00" rx="3" fill="#375BB0"/>
+<text x="508.20" y="336.00" font-weight="600" font-size="15px" fill="#375BB0" text-anchor="start">75.35%</text>
+<text x="35.00" y="406.00" font-weight="600" font-size="17px" fill="#123349" text-anchor="start">Verified + distractors</text>
+<rect x="243.00" y="388.00" width="304.32" height="25.00" rx="3" fill="#375BB0"/>
+<text x="556.32" y="406.00" font-weight="600" font-size="15px" fill="#375BB0" text-anchor="start">89.51%</text>
+<text x="690.00" y="120.00" font-weight="650" font-size="19px" fill="#007F74" text-anchor="start">Paired distractors</text>
+<path d="M690.00 157.00L690.00 427.00" stroke="#D7E3E9" stroke-width="1"/>
+<text x="690.00" y="148.00" font-weight="400" font-size="13px" fill="#4B6978" text-anchor="middle">0%</text>
+<path d="M775.00 157.00L775.00 427.00" stroke="#D7E3E9" stroke-width="1"/>
+<text x="775.00" y="148.00" font-weight="400" font-size="13px" fill="#4B6978" text-anchor="middle">25%</text>
+<path d="M860.00 157.00L860.00 427.00" stroke="#D7E3E9" stroke-width="1"/>
+<text x="860.00" y="148.00" font-weight="400" font-size="13px" fill="#4B6978" text-anchor="middle">50%</text>
+<path d="M945.00 157.00L945.00 427.00" stroke="#D7E3E9" stroke-width="1"/>
+<text x="945.00" y="148.00" font-weight="400" font-size="13px" fill="#4B6978" text-anchor="middle">75%</text>
+<path d="M1030.00 157.00L1030.00 427.00" stroke="#D7E3E9" stroke-width="1"/>
+<text x="1030.00" y="148.00" font-weight="400" font-size="13px" fill="#4B6978" text-anchor="middle">100%</text>
+<rect x="690.00" y="178.00" width="105.32" height="25.00" rx="3" fill="#007F74"/>
+<text x="804.32" y="196.00" font-weight="600" font-size="15px" fill="#007F74" text-anchor="start">30.98%</text>
+<rect x="690.00" y="248.00" width="110.37" height="25.00" rx="3" fill="#007F74"/>
+<text x="809.37" y="266.00" font-weight="600" font-size="15px" fill="#007F74" text-anchor="start">32.46%</text>
+<rect x="690.00" y="318.00" width="95.80" height="25.00" rx="3" fill="#007F74"/>
+<text x="794.80" y="336.00" font-weight="600" font-size="15px" fill="#007F74" text-anchor="start">28.18%</text>
+<rect x="690.00" y="388.00" width="193.46" height="25.00" rx="3" fill="#007F74"/>
+<text x="892.46" y="406.00" font-weight="600" font-size="15px" fill="#007F74" text-anchor="start">56.90%</text>
+<text x="35.00" y="463.00" font-weight="400" font-size="16px" fill="#4B6978" text-anchor="start">SFT checkpoints · mean strict success across five seeds · 1,536 matched questions per panel</text>
+</svg>
